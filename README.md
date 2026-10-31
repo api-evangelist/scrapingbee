@@ -1,4 +1,4 @@
-# ScrapingBee (scrapingbee)
+# ScrapingBee
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,164 +66,138 @@
 
 ScrapingBee is a France-based web scraping API that handles headless browsers, proxy rotation, anti-bot defenses, and CAPTCHA solving so developers can extract data from any website with a single API call. The platform exposes a unified HTML scraping endpoint alongside dedicated APIs for Google Search, Amazon, Walmart, YouTube, and ChatGPT, with JavaScript rendering, AI-powered data extraction, screenshots, and an MCP server for agentic workflows.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/scrapingbee/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/scrapingbee/refs/heads/main/apis.yml)
+**Areas:** AI Extraction · Anti-Bot · Data Aggregation · Data Extraction · Browser Automation · JavaScript Rendering · Proxy Rotation · Screenshots · Search Engines · Web Scraping
 
-## Scope
+## ScrapingBee on APIs.io
 
-- **Type:** Index
+Everything profiled for ScrapingBee is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/scrapingbee/](https://apis.io/providers/scrapingbee/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-- AI Extraction
-- Anti-Bot
-- Data Aggregation
-- Data Extraction
-- Headless Browser
-- JavaScript Rendering
-- Proxy Rotation
-- Screenshots
-- Search Engine
-- Web Scraping
+- [ScrapingBee Google Search API](https://apis.io/apis/scrapingbee/google-search-api/) — The Google Search API returns structured JSON SERP data covering organic results, knowledge graph, featured snippets, related searches, news, maps, image…
+- [ScrapingBee Data Extraction API](https://apis.io/apis/scrapingbee/data-extraction-api/) — The Data Extraction API layers structured-data extraction rules on top of HTML API calls so callers receive parsed JSON instead of raw HTML. Supports CSS…
+- [ScrapingBee AI Web Scraping API](https://apis.io/apis/scrapingbee/ai-extraction-api/) — The AI Web Scraping API leverages LLM-driven extraction to lift content from web pages by expressing what you need in plain English via the ai_query…
+- [ScrapingBee Screenshot API](https://apis.io/apis/scrapingbee/screenshot-api/) — The Screenshot API captures full-page or viewport screenshots of any URL using headless Chrome, with control over viewport size, full_page rendering, image…
+- [ScrapingBee Google Search API](https://apis.io/apis/scrapingbee/scrapingbee-google-search-api-api/) — Structured Google SERP results (web, news, maps, images).
+- [ScrapingBee HTML API](https://apis.io/apis/scrapingbee/scrapingbee-html-api-api/) — Headless-browser scraping with proxy rotation, screenshots, and AI extraction.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-03-26
-- **Modified:** 2026-05-25
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### ScrapingBee HTML API
+Model Context Protocol servers that expose the API to agents.
 
-The core HTML API extracts rendered HTML, screenshots, or structured JSON from any website using headless Chrome with automatic proxy rotation. Supports JavaScript rendering (5 credits per request), js_scenario for automated clicks/scroll/form-fill interactions, wait/wait_for/wait_browser timing controls, residential premium_proxy (10-25 credits), stealth_proxy pool (75 credits), country_code geotargeting, custom cookies and headers, and AI-powered extraction via the ai_query parameter or CSS/XPath extract_rules.
+- [mcp-server](https://apis.io/servers/scrapingbee/mcp-server/)
 
-- **Human URL:** [https://www.scrapingbee.com](https://www.scrapingbee.com)
-- **Base URL:** `https://app.scrapingbee.com/api/v1`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- HTML Extraction
-- JavaScript Rendering
-- Headless Browser
-- Web Scraping
-- Screenshots
+- [Scrapingbee Agentic Access](https://apis.io/agentic-access/scrapingbee/scrapingbee-agentic-access/)
 
-#### Properties
+#### Collections (5)
 
-- [Documentation](https://www.scrapingbee.com/documentation/)
-- [Getting Started](https://www.scrapingbee.com/documentation/#quickstart)
-- [Authentication](https://www.scrapingbee.com/documentation/#authentication)
-- [OpenAPI](openapi/scrapingbee-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/scrapingbee.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/scrapingbee.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Postman and Open Collection request collections.
 
-### ScrapingBee Google Search API
+- [ScrapingBee API](https://apis.io/collections/scrapingbee/open-scrapingbee/)
+- [ScrapingBee Google Search API API](https://apis.io/collections/scrapingbee/open-scrapingbee-google-search-api-api/)
+- [ScrapingBee Google Search API HTML API API](https://apis.io/collections/scrapingbee/open-scrapingbee-html-api-api/)
+- [ScrapingBee Google Search API API](https://apis.io/collections/scrapingbee/postman-scrapingbee-google-search-api-api/)
+- [ScrapingBee Google Search API HTML API API](https://apis.io/collections/scrapingbee/postman-scrapingbee-html-api-api/)
 
-The Google Search API returns structured JSON SERP data covering organic results, knowledge graph, featured snippets, related searches, news, maps, image results, and ads. Supports search_type (web, news, maps, images), country_code localization, light_request mode for cheaper faster queries, full_html alongside structured output, and any extra Google query parameters (gl, hl, num, start).
+#### Security (2)
 
-- **Human URL:** [https://www.scrapingbee.com/documentation/google/](https://www.scrapingbee.com/documentation/google/)
-- **Base URL:** `https://app.scrapingbee.com/api/v1/google`
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags
+- [Scrapingbee Authentication](https://apis.io/security/scrapingbee/scrapingbee-authentication/)
+- [Scrapingbee Domain Security](https://apis.io/security/scrapingbee/scrapingbee-domain-security/)
 
-- Search Engine
-- SERP
-- Google
-- Structured Data
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://www.scrapingbee.com/documentation/google/)
-- [Postman Collection](collections/scrapingbee.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/scrapingbee.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Scrapingbee Plans Pricing](https://apis.io/plans/scrapingbee/scrapingbee-plans-pricing/)
 
-### ScrapingBee Data Extraction API
+#### Rate limits (1)
 
-The Data Extraction API layers structured-data extraction rules on top of HTML API calls so callers receive parsed JSON instead of raw HTML. Supports CSS selectors, XPath expressions, nested objects and arrays, attribute extraction, and AI-powered natural-language extraction where you describe what you need in plain English.
+Published request limits.
 
-- **Human URL:** [https://www.scrapingbee.com/features/data-extraction/](https://www.scrapingbee.com/features/data-extraction/)
-- **Base URL:** `https://app.scrapingbee.com/api/v1`
+- [Scrapingbee Rate Limits](https://apis.io/rate-limits/scrapingbee/scrapingbee-rate-limits/)
 
-#### Tags
+#### FinOps (1)
 
-- AI Extraction
-- Data Extraction
-- Structured Data
-- CSS Selectors
+What the API costs to run, by operation.
 
-#### Properties
+- [Scrapingbee Finops](https://apis.io/finops/scrapingbee/scrapingbee-finops/)
 
-- [Documentation](https://www.scrapingbee.com/documentation/data-extraction/)
-- [Postman Collection](collections/scrapingbee.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/scrapingbee.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+## Where to find this API
 
-### ScrapingBee AI Web Scraping API
-
-The AI Web Scraping API leverages LLM-driven extraction to lift content from web pages by expressing what you need in plain English via the ai_query parameter, with no CSS selectors, XPath, or parsing code required. Supports JSON and Markdown output for downstream agentic use.
-
-- **Human URL:** [https://www.scrapingbee.com/features/ai-web-scraping-api/](https://www.scrapingbee.com/features/ai-web-scraping-api/)
-- **Base URL:** `https://app.scrapingbee.com/api/v1`
-
-#### Tags
-
-- AI
-- LLM
-- Data Extraction
-- Natural Language
-
-#### Properties
-
-- [Documentation](https://www.scrapingbee.com/documentation/)
-- [Postman Collection](collections/scrapingbee.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/scrapingbee.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### ScrapingBee Screenshot API
-
-The Screenshot API captures full-page or viewport screenshots of any URL using headless Chrome, with control over viewport size, full_page rendering, image format, and combination with JavaScript scenarios for capturing post-interaction states.
-
-- **Human URL:** [https://www.scrapingbee.com/features/screenshot-api/](https://www.scrapingbee.com/features/screenshot-api/)
-- **Base URL:** `https://app.scrapingbee.com/api/v1`
-
-#### Tags
-
-- Screenshots
-- Headless Browser
-- Image Capture
-
-#### Properties
-
-- [Documentation](https://www.scrapingbee.com/documentation/#screenshot)
-- [Postman Collection](collections/scrapingbee.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/scrapingbee.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.scrapingbee.com)
 - [Documentation](https://www.scrapingbee.com/documentation/)
-- [Getting Started](https://www.scrapingbee.com/documentation/#quickstart)
+- [Getting started](https://www.scrapingbee.com/documentation/#quickstart)
 - [Pricing](https://www.scrapingbee.com/pricing/)
-- [Blog](https://www.scrapingbee.com/blog/)
-- [Sign Up](https://app.scrapingbee.com/account/register)
-- [Login](https://app.scrapingbee.com/account/login)
 - [Support](https://help.scrapingbee.com)
-- [Status](https://status.scrapingbee.com)
 - [Changelog](https://www.scrapingbee.com/changelog/)
-- [Terms of Service](https://www.scrapingbee.com/terms-and-conditions/)
-- [Privacy Policy](https://www.scrapingbee.com/privacy-policy/)
-- [GitHub Organization](https://github.com/ScrapingBee)
-- [LinkedIn](https://www.linkedin.com/company/scrapingbee)
-- [Python S D K](https://github.com/ScrapingBee/scrapingbee-python)
-- [Node S D K](https://github.com/ScrapingBee/scrapingbee-node)
-- [C L I](https://github.com/ScrapingBee/scrapingbee-cli)
-- [Postman Collection](https://www.postman.com/api-evangelist/scraping/documentation/ygpc6xm/scrapingbee) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [M C P Server](https://github.com/ScrapingBee/mcp-server)
-- [Integration](https://github.com/ScrapingBee/scrapingbee-n8n)
-- [Integration](https://github.com/ScrapingBee/scrapy-scrapingbee)
-- [Integration](https://github.com/ScrapingBee/langchain-scrapingbee)
-- [Plans](plans/scrapingbee-plans-pricing.yml)
-- [Rate Limits](rate-limits/scrapingbee-rate-limits.yml)
-- [Fin Ops](finops/scrapingbee-finops.yml)
+- [Blog](https://www.scrapingbee.com/blog/)
+- [Terms of service](https://www.scrapingbee.com/terms-and-conditions/)
+- [Privacy policy](https://www.scrapingbee.com/privacy-policy/)
+- [GitHub](https://github.com/ScrapingBee)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 39.9** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 49.6 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 46.1 |
+
+**Agent readiness 22.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scrapingbee/](https://apis.io/providers/scrapingbee/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ScrapingBee: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/scrapingbee/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
