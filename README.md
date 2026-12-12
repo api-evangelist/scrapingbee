@@ -95,7 +95,20 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Scrapingbee Agentic Access](https://apis.io/agentic-access/scrapingbee/scrapingbee-agentic-access/)
+- [ScrapingBee Agentic Access](https://apis.io/agentic-access/scrapingbee/scrapingbee-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [GoogleSerpResponse](https://apis.io/schemas/scrapingbee/scrapingbee-google-serp-response/)
+- [JsonResponse](https://apis.io/schemas/scrapingbee/scrapingbee-json-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Scrapingbee Context](https://apis.io/jsonld/scrapingbee/scrapingbee-context/)
 
 #### Collections (5)
 
@@ -107,30 +120,37 @@ Postman and Open Collection request collections.
 - [ScrapingBee Google Search API API](https://apis.io/collections/scrapingbee/postman-scrapingbee-google-search-api-api/)
 - [ScrapingBee Google Search API HTML API API](https://apis.io/collections/scrapingbee/postman-scrapingbee-html-api-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ScrapingBee API Rules](https://apis.io/rules/scrapingbee/scrapingbee-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Scrapingbee Authentication](https://apis.io/security/scrapingbee/scrapingbee-authentication/)
-- [Scrapingbee Domain Security](https://apis.io/security/scrapingbee/scrapingbee-domain-security/)
+- [ScrapingBee Authentication](https://apis.io/security/scrapingbee/scrapingbee-authentication/)
+- [ScrapingBee Domain Security](https://apis.io/security/scrapingbee/scrapingbee-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Scrapingbee Plans Pricing](https://apis.io/plans/scrapingbee/scrapingbee-plans-pricing/)
+- [ScrapingBee Plans Pricing](https://apis.io/plans/scrapingbee/scrapingbee-plans-pricing/)
+- [ScrapingBee Price Estimates](https://apis.io/plans/scrapingbee/scrapingbee-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Scrapingbee Rate Limits](https://apis.io/rate-limits/scrapingbee/scrapingbee-rate-limits/)
+- [ScrapingBee Rate Limits](https://apis.io/rate-limits/scrapingbee/scrapingbee-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Scrapingbee Finops](https://apis.io/finops/scrapingbee/scrapingbee-finops/)
+- [ScrapingBee Finops](https://apis.io/finops/scrapingbee/scrapingbee-finops/)
 
 ## Where to find this API
 
@@ -141,26 +161,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.scrapingbee.com/documentation/#quickstart)
 - [Pricing](https://www.scrapingbee.com/pricing/)
 - [Support](https://help.scrapingbee.com)
-- [Changelog](https://www.scrapingbee.com/changelog/)
 - [Blog](https://www.scrapingbee.com/blog/)
+- [Trust centre](https://trust.scrapingbee.com/)
 - [Terms of service](https://www.scrapingbee.com/terms-and-conditions/)
 - [Privacy policy](https://www.scrapingbee.com/privacy-policy/)
 - [GitHub](https://github.com/ScrapingBee)
+- [Status](https://status.scrapingbee.com/)
 
 ## API Evangelist rating
 
-**Kin Score 39.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 49.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 71.7 |
+| Contract quality | 56.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 46.1 |
+| Access clarity | 80.9 |
 
-**Agent readiness 22.7** — agent-aware
+**Agent readiness 22.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -185,8 +206,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/scrapingbee/](https://apis.io/providers/scrapingbee/).
 
